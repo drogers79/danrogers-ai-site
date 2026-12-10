@@ -587,3 +587,32 @@ a.card:hover { text-decoration: none; border-color: rgba(59,130,246,0.45); trans
   font-size: 0.875rem;
 }
 .footer-links a { color: var(--gray-300); }
+
+/* ===========================
+   ARTICLE / GUIDE PAGES
+   =========================== */
+.article { max-width: 760px; margin: 0 auto; padding: 1rem 1.5rem 5rem; }
+.article h2 { font-size: clamp(1.4rem, 3vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; margin: 3.25rem 0 1rem; }
+.article h3 { font-size: 1.2rem; font-weight: 700; margin: 2.25rem 0 0.75rem; color: var(--accent-bright); }
+.article p { color: var(--gray-300); font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.1rem; }
+.article p strong, .article li strong { color: var(--white); }
+.article .checklist { margin: 1rem 0 1.5rem; }
+.article .callout { margin: 2rem 0; }
+.article .callout p { font-size: 1rem; margin-bottom: 0.5rem; }
+.article .faq { margin-top: 1rem; }
+.tldr { background: var(--navy-light); border: 1px solid rgba(59,130,246,0.25); border-left: 4px solid var(--accent); border-radius: 12px; padding: 1.75rem 2rem; margin-top: 1rem; }
+.tldr h2 { margin: 0 0 0.25rem; font-size: 1.2rem; }
+.example-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.5rem 0; }
+@media (max-width: 640px) { .example-grid { grid-template-columns: 1fr; } }
+.example { background: var(--navy-light); border: 1px solid rgba(59,130,246,0.14); border-radius: 10px; padding: 1.1rem 1.25rem; }
+.example strong { display: block; color: var(--white); font-size: 0.95rem; margin-bottom: 0.35rem; }
+.example span { color: var(--gray-300); font-size: 0.92rem; line-height: 1.6; }
+.table-wrap { overflow-x: auto; margin: 1.5rem 0 0.5rem; }
+.article table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.article th, .article td { text-align: left; padding: 0.85rem 1rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.article th { color: var(--gray-400); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.article td { color: var(--gray-300); }
+.article td:first-child { color: var(--white); font-weight: 600; }
+.small-note { font-size: 0.85rem !important; color: var(--gray-400) !important; }
+.author-box { margin-top: 3rem; padding: 1.5rem; border-top: 1px solid rgba(255,255,255,0.08); }
+.author-box p { font-size: 0.95rem; margin: 0; }
