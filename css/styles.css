@@ -616,3 +616,40 @@ a.card:hover { text-decoration: none; border-color: rgba(59,130,246,0.45); trans
 .small-note { font-size: 0.85rem !important; color: var(--gray-400) !important; }
 .author-box { margin-top: 3rem; padding: 1.5rem; border-top: 1px solid rgba(255,255,255,0.08); }
 .author-box p { font-size: 0.95rem; margin: 0; }
+
+/* ===========================
+   CALL / TEXT
+   =========================== */
+.nav-links .nav-phone a { color: var(--white); font-weight: 600; white-space: nowrap; }
+.nav-links .nav-phone a:hover { color: var(--accent-bright); }
+.nav-phone-label { color: var(--gray-400); font-weight: 500; }
+@media (max-width: 960px) { .nav-phone-label { display: none; } }
+@media (max-width: 760px) { .nav-links { gap: 1.25rem; } }
+@media (min-width: 641px) and (max-width: 700px) { .nav-links { gap: 0.75rem; } .nav-links a { white-space: nowrap; } }
+
+p.phone-line { margin: 1.25rem 0 0; font-size: 1rem; color: var(--gray-300); position: relative; }
+.phone-line a { color: var(--white); font-weight: 700; white-space: nowrap; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+.phone-line a:hover { color: var(--accent-bright); }
+
+.phone-box { margin: 2rem auto 0; max-width: 440px; padding: 1.5rem; background: var(--navy-light); border: 1px solid rgba(59,130,246,0.3); border-radius: 12px; }
+.phone-box .phone-box-label { font-size: 0.95rem; margin: 0; }
+.phone-box-number { display: inline-block; margin: 0.25rem 0 1rem; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; color: var(--white); }
+.phone-box-actions { display: flex; gap: 0.75rem; justify-content: center; }
+.phone-box-actions a { flex: 1; padding-left: 1rem; padding-right: 1rem; }
+
+/* Fixed bar on phones only: one tap to call or text */
+.phone-bar { display: none; }
+@media (max-width: 640px) {
+  .phone-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
+    display: flex; gap: 0.75rem;
+    padding: 0.65rem 1rem calc(0.65rem + env(safe-area-inset-bottom));
+    background: var(--navy);
+    border-top: 1px solid rgba(59,130,246,0.3);
+  }
+  .phone-bar a { flex: 1; min-height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 8px; font-weight: 700; }
+  .phone-bar a:hover { text-decoration: none; }
+  .phone-bar-call { background: #2563eb; color: var(--white); }
+  .phone-bar-text { border: 1px solid var(--accent-bright); color: var(--white); }
+  body { padding-bottom: calc(4.4rem + env(safe-area-inset-bottom)); }
+}
